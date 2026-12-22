@@ -1,0 +1,33 @@
+{
+ "n": 3896,
+ "name": "Emergency Plan Builder",
+ "function": "planner of accessible emergency adaptations with steps, estimated costs and priorities",
+ "palette": "#e879f9",
+ "layout": "rail",
+ "port": 38960,
+ "defaults": [
+  38.0,
+  8.0,
+  275.0,
+  6.0
+ ],
+ "result": [
+  10450.0,
+  4.75,
+  15.79,
+  56.0
+ ],
+ "inputs": [
+  "Adaptation steps planned",
+  "Weeks available",
+  "Estimated cost per step",
+  "Priority steps first"
+ ],
+ "outputs": [
+  "Total estimated cost",
+  "Steps per week",
+  "Priority share (%)",
+  "Days in the plan"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 12 L74 46 L110 48 L82 70 L92 106 L60 86 L28 106 L38 70 L10 48 L46 46Z\" fill=\"#e879f9\"/></svg>"
+}
